@@ -1,0 +1,13 @@
+** start of index.jsx **
+
+const state = [];
+
+// Change code below this line
+const mapStateToProps = (state) => {
+  return {
+    messages: state
+  };
+}
+
+** end of index.jsx **
+
